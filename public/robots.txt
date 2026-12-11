@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /artist/dashboard
+Disallow: /artist/profile/edit
+Disallow: /orders
+Disallow: /order/
+Disallow: /messages
+
+Sitemap: __BASE_URL__/sitemap.xml
